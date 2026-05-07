@@ -1,0 +1,128 @@
+body {
+    margin: 0;
+    background-color: lightyellow;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+header {
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.card {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#input {
+    padding: 15px;
+    width: 250px;
+    border-radius: 10px;
+    border: 1px solid gray;
+    font-size: 16px;
+}
+
+#sendBtn {
+    padding: 15px;
+    border: none;
+    background-color: blueviolet;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#sendBtn:hover {
+    background-color: rgb(59, 13, 101);
+}
+
+#content {
+    width: 400px;
+    height: 500px;
+    overflow-y: auto;
+
+    background-color: white;
+    border-radius: 15px;
+    padding: 20px;
+
+    box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.3);
+}
+
+.message {
+    background-color: blueviolet;
+    color: white;
+
+    padding: 12px;
+    border-radius: 10px;
+
+    margin-bottom: 10px;
+
+    word-break: break-word;
+}
+
+#viewerBtn,
+#backBtn {
+    padding: 15px 25px;
+    border: none;
+    background-color: black;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 15px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+#viewerBtn:hover,
+#backBtn:hover {
+    background-color: rgb(49, 49, 49);
+}
+
+.message {
+    background-color: blueviolet;
+    color: white;
+
+    padding: 12px;
+    border-radius: 10px;
+
+    margin-bottom: 10px;
+
+    word-break: break-word;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.buttons {
+    display: flex;
+    gap: 5px;
+}
+
+.deleteBtn {
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.editBtn {
+    background-color: orange;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
